@@ -97,9 +97,7 @@ class EtherpadLiteClient
         if (!isset($result->message)) {
             throw new RuntimeException("API response has no message");
         }
-        if (!isset($result->data)) {
-            $result->data = null;
-        }
+        $result->data ??= null;
 
         switch ($result->code) {
             case self::CODE_OK:

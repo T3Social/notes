@@ -1,6 +1,10 @@
 Changelog
 =========
 
+0.13.4 (Unreleased)
+-------------------
+- Enh: Automated code refactoring for HumHub 1.18 using Rector
+
 0.13.3 (July 8, 2026)
 ---------------------
 - Fix: Make m150726_182212_namespace migration resilient to evolved schema (activity.module column no longer exists)
